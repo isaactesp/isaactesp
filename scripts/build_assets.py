@@ -362,10 +362,10 @@ def tools():
 
 
 PROJECTS = [
-    ("SQL-Query-Agent", "REPO·01", "Plain-English queries over a dbt warehouse.", ["dbt", "Ollama", "ChromaDB"]),
-    ("Distributed-ML-Server", "REPO·02", "Train and serve ML models, client–server.", ["Java", "Python"]),
-    ("Library-Management", "REPO·03", "Library system built on SOLID principles.", ["Java"]),
-    ("gradient_descent", "REPO·04", "Gradient descent, from scratch.", ["Python", "NumPy"]),
+    ("SQL-Query-Agent", "REPO·01", "Plain-English queries over a dbt warehouse.", ["Text-to-SQL", "RAG", "Data modeling"]),
+    ("Distributed-ML-Server", "REPO·02", "Train and serve ML models, client–server.", ["Concurrency", "Client–server", "ML pipelines"]),
+    ("Library-Management", "REPO·03", "Library system built on SOLID principles.", ["SOLID", "N-tier architecture", "OOP"]),
+    ("gradient_descent", "REPO·04", "Gradient descent, from scratch.", ["Optimization", "Linear regression", "Numerical methods"]),
 ]
 
 
